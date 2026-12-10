@@ -11,7 +11,6 @@ public class WiimoteTest : MonoBehaviour
         if (wm == null)
         {
             WiimoteManager.FindWiimotes();
-            Debug.Log("Wiimote non trouvée !");
             if (!WiimoteManager.HasWiimote()) return;
 
             wm = WiimoteManager.Wiimotes[0];
@@ -29,8 +28,8 @@ public class WiimoteTest : MonoBehaviour
         if (wm.Button.d_up) Debug.Log("Haut");
 
         float[] accel = wm.Accel.GetCalibratedAccelData();
-        if (Time.frameCount % 30 == 0)
-            Debug.Log($"Accel : {accel[0]:F2} / {accel[1]:F2} / {accel[2]:F2}");
+        //if (Time.frameCount % 30 == 0)
+            //Debug.Log($"Accel : {accel[0]:F2} / {accel[1]:F2} / {accel[2]:F2}");
     }
 
     void OnApplicationQuit()
