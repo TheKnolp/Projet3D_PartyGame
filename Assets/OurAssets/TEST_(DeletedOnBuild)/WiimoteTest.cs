@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Playables;
 using WiimoteApi;
 
 public class WiimoteTest : MonoBehaviour
@@ -26,6 +27,10 @@ public class WiimoteTest : MonoBehaviour
         if (wm.Button.a) Debug.Log("Bouton A");
         if (wm.Button.b) Debug.Log("Bouton B");
         if (wm.Button.d_up) Debug.Log("Haut");
+        if(wm.Button.b)
+        {
+            wm.RumbleOn = wm.Button.a;
+        }
 
         float[] accel = wm.Accel.GetCalibratedAccelData();
         //if (Time.frameCount % 30 == 0)
