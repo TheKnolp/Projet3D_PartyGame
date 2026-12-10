@@ -6,7 +6,7 @@ public class WiiMoteIRPointer : MonoBehaviour
     [Header("Pointeur")]
     public float pointerSize = 24f;
     public Color pointerColor = Color.red;
-    public bool invertY = false;          // à cocher si le pointeur monte/descend à l'envers
+    public bool invertY = false;          
     [Range(0f, 0.95f)] public float smoothing = 0.5f;
 
     [Header("Debug")]
@@ -14,7 +14,7 @@ public class WiiMoteIRPointer : MonoBehaviour
 
     Wiimote wm;
     Texture2D tex;
-    Vector2 pointerPos;                   // position normalisée 0..1
+    Vector2 pointerPos;                  
     bool pointerVisible;
     bool irReady;
 

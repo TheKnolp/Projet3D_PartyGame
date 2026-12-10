@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.Playables;
 using WiimoteApi;
 
 public class WiimoteTest : MonoBehaviour
