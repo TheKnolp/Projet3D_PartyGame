@@ -361,8 +361,10 @@ GameObject:
   m_Component:
   - component: {fileID: 313856174}
   - component: {fileID: 313856173}
+  - component: {fileID: 313856175}
+  - component: {fileID: 313856176}
   m_Layer: 0
-  m_Name: WiimotChecker
+  m_Name: WiimotTester
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -388,11 +390,85 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 313856172}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0, y: 0, z: -0}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
+  m_Father: {fileID: 820555158}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &313856175
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 313856172}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3af1b2c5e791a4f48bd0dcf948b3f362, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WiiMoteIRPointer
+  pointerSize: 24
+  pointerColor: {r: 1, g: 0, b: 0, a: 1}
+  invertY: 0
+  smoothing: 0.5
+  showRawIRDots: 1
+--- !u!114 &313856176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 313856172}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26855f110cba8b740b8894cc7ed5be0f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WiimoteVibration
+--- !u!1 &820555156
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820555158}
+  - component: {fileID: 820555157}
+  m_Layer: 0
+  m_Name: WiimoteManagers
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &820555157
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 820555156}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67c638d54e40021428123c79a1c4c6da, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WiimoteHub
+--- !u!4 &820555158
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 820555156}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 313856174}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &929019689
@@ -884,6 +960,6 @@ SceneRoots:
   m_Roots:
   - {fileID: 54533845}
   - {fileID: 929019691}
-  - {fileID: 313856174}
   - {fileID: 1746335340}
   - {fileID: 1022615704}
+  - {fileID: 820555158}

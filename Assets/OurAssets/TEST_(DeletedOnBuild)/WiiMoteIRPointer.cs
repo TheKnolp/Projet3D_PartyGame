@@ -27,16 +27,9 @@ public class WiiMoteIRPointer : MonoBehaviour
 
     void Update()
     {
-        // 1. Recherche de la Wiimote
-        if (wm == null)
-        {
-            WiimoteManager.FindWiimotes();
-            if (!WiimoteManager.HasWiimote()) return;
-
-            wm = WiimoteManager.Wiimotes[0];
-            wm.SendPlayerLED(true, false, false, false);
-            irReady = false;
-        }
+        var hub = WiimoteHub.Instance;
+        wm = hub.Wm;
+        if (hub == null || hub.Wm == null) return;
 
         // 2. Activation de la caméra IR (une seule fois)
         if (!irReady)
@@ -100,10 +93,5 @@ public class WiiMoteIRPointer : MonoBehaviour
             GUI.DrawTexture(new Rect(x - pointerSize / 2, y - pointerSize / 2, pointerSize, pointerSize), tex);
         }
         GUI.color = Color.white;
-    }
-
-    void OnApplicationQuit()
-    {
-        if (wm != null) WiimoteManager.Cleanup(wm);
     }
 }

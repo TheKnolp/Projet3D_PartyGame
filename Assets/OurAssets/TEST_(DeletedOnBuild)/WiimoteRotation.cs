@@ -14,14 +14,9 @@ public class WiimoteRotation : MonoBehaviour
 
     void Update()
     {
-        if (wm == null)
-        {
-            WiimoteManager.FindWiimotes();
-            if (!WiimoteManager.HasWiimote()) return;
-            wm = WiimoteManager.Wiimotes[0];
-            wm.SendPlayerLED(true, false, false, false);
-            wm.SendDataReportMode(InputDataType.REPORT_BUTTONS_ACCEL);
-        }
+        var hub = WiimoteHub.Instance;
+        wm = hub.Wm;
+        if (hub == null || hub.Wm == null) return;
 
         int ret;
         do { ret = wm.ReadWiimoteData(); } while (ret > 0);
@@ -45,10 +40,5 @@ public class WiimoteRotation : MonoBehaviour
         Quaternion target = Quaternion.Euler(pitch, yaw, -roll);
         transform.rotation = Quaternion.Slerp(transform.rotation, target,
                                               rotationSpeed * Time.deltaTime);
-    }
-
-    void OnApplicationQuit()
-    {
-        if (wm != null) WiimoteManager.Cleanup(wm);
     }
 }

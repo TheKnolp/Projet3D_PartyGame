@@ -9,17 +9,9 @@ public class WiimoteVibration : MonoBehaviour
 
     void Update()
     {
-        if (wm == null)
-        {
-            WiimoteManager.FindWiimotes();
-            if (!WiimoteManager.HasWiimote()) return;
-            wm = WiimoteManager.Wiimotes[0];
-            wm.SendPlayerLED(true, false, false, false);
-            wm.SendDataReportMode(InputDataType.REPORT_BUTTONS_ACCEL);
-        }
-
-        int ret;
-        do { ret = wm.ReadWiimoteData(); } while (ret > 0);
+        var hub = WiimoteHub.Instance;
+        wm = hub.Wm;
+        if (hub == null || hub.Wm == null) return;
 
         if (wm.Button.a) Rumble(0.3f);
     }
@@ -40,15 +32,5 @@ public class WiimoteVibration : MonoBehaviour
         wm.RumbleOn = false;
         wm.SendPlayerLED(true, false, false, false);   // arrête la vibration
         rumbleRoutine = null;
-    }
-
-    void OnApplicationQuit()
-    {
-        if (wm != null)
-        {
-            wm.RumbleOn = false;
-            wm.SendPlayerLED(true, false, false, false);
-            WiimoteManager.Cleanup(wm);
-        }
     }
 }
