@@ -409,11 +409,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3af1b2c5e791a4f48bd0dcf948b3f362, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WiiMoteIRPointer
-  pointerSize: 24
-  pointerColor: {r: 1, g: 0, b: 0, a: 1}
-  invertY: 0
-  smoothing: 0.5
-  showRawIRDots: 1
 --- !u!114 &313856176
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -682,6 +677,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 67c638d54e40021428123c79a1c4c6da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WiimoteHub
+  scanInterval: 1
+  noDataTimeout: 0
+  dontDestroyOnLoad: 1
 --- !u!4 &820555158
 Transform:
   m_ObjectHideFlags: 0
@@ -715,7 +713,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!108 &929019690
 Light:
   m_ObjectHideFlags: 0
@@ -1143,7 +1141,7 @@ Transform:
   m_GameObject: {fileID: 1746335336}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0.32, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1161,10 +1159,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4c815907a42c09e449070957feb33d5b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WiimoteRotation
-  rotationSpeed: 12
-  invertPitch: 0
-  invertRoll: 0
-  yawSpeed: 90
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

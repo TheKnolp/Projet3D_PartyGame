@@ -1287,16 +1287,22 @@ MonoBehaviour:
     m_OverrideState: 1
     m_Value: 0
   outlineColour:
-    m_OverrideState: 0
+    m_OverrideState: 1
     m_Value: {r: 0, g: 0, b: 0, a: 1}
   outlineThickness:
-    m_OverrideState: 0
+    m_OverrideState: 1
     m_Value: 1
   depthBias:
-    m_OverrideState: 0
+    m_OverrideState: 1
     m_Value: 1
   depthMultiplier:
-    m_OverrideState: 0
+    m_OverrideState: 1
+    m_Value: 1
+  normalBias:
+    m_OverrideState: 1
+    m_Value: 1
+  normalMultiplier:
+    m_OverrideState: 1
     m_Value: 1
 --- !u!114 &11400000
 MonoBehaviour:
@@ -1354,6 +1360,7 @@ MonoBehaviour:
   - {fileID: 7951541276863069335}
   - {fileID: -2818782007324007459}
   - {fileID: -30844946712077830}
+  - {fileID: 5705266713358603541}
 --- !u!114 &448115243408767295
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -1934,6 +1941,22 @@ MonoBehaviour:
   proceduralSoftness:
     m_OverrideState: 1
     m_Value: 0.5
+--- !u!114 &5705266713358603541
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f24c18184ffd794bb114a5cbb2bad15, type: 3}
+  m_Name: ToonShadingPP
+  m_EditorClassIdentifier: Assembly-CSharp::ToonShadingPP
+  active: 1
+  _posterizeAmount:
+    m_OverrideState: 1
+    m_Value: 0
 --- !u!114 &6286601557962168772
 MonoBehaviour:
   m_ObjectHideFlags: 3
