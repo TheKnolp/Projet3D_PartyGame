@@ -261,10 +261,10 @@ MonoBehaviour:
     m_Value: 1
   depthMultiplier:
     m_OverrideState: 1
-    m_Value: 1
+    m_Value: 10
   normalBias:
     m_OverrideState: 1
-    m_Value: 1
+    m_Value: 4.01
   normalMultiplier:
     m_OverrideState: 1
     m_Value: 1
