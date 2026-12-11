@@ -3,7 +3,7 @@ using UnityEngine;
 using WiimoteApi;
 
 public class WiimoteVibration : MonoBehaviour
-{
+{/*
     Wiimote wm;
     Coroutine rumbleRoutine;
 
@@ -32,5 +32,5 @@ public class WiimoteVibration : MonoBehaviour
         wm.RumbleOn = false;
         wm.SendPlayerLED(true, false, false, false);   // arrête la vibration
         rumbleRoutine = null;
-    }
+    }*/
 }

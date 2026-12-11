@@ -2,7 +2,7 @@ using UnityEngine;
 using WiimoteApi;
 
 public class WiiMoteIRPointer : MonoBehaviour
-{
+{/*
     [Header("Pointeur")]
     public float pointerSize = 24f;
     public Color pointerColor = Color.red;
@@ -93,5 +93,5 @@ public class WiiMoteIRPointer : MonoBehaviour
             GUI.DrawTexture(new Rect(x - pointerSize / 2, y - pointerSize / 2, pointerSize, pointerSize), tex);
         }
         GUI.color = Color.white;
-    }
+    }*/
 }

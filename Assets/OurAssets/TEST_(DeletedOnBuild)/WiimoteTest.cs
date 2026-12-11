@@ -2,7 +2,7 @@ using UnityEngine;
 using WiimoteApi;
 
 public class WiimoteTest : MonoBehaviour
-{
+{/*
     Wiimote wm;
 
     void Update()
@@ -14,5 +14,5 @@ public class WiimoteTest : MonoBehaviour
         if (wm.Button.a) Debug.Log("Bouton A");
         if (wm.Button.b) {Debug.Log("Bouton B");};
         if (wm.Button.d_up) { Debug.Log("Haut");} ;
-    }
+    }*/
 }

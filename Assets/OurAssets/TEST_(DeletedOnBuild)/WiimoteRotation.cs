@@ -2,7 +2,7 @@ using UnityEngine;
 using WiimoteApi;
 
 public class WiimoteRotation : MonoBehaviour
-{
+{/*
     [Header("Réglages")]
     [Range(1f, 30f)] public float rotationSpeed = 12f;  // vitesse de lissage
     public bool invertPitch = false;
@@ -40,5 +40,5 @@ public class WiimoteRotation : MonoBehaviour
         Quaternion target = Quaternion.Euler(pitch, yaw, -roll);
         transform.rotation = Quaternion.Slerp(transform.rotation, target,
                                               rotationSpeed * Time.deltaTime);
-    }
+    }*/
 }
