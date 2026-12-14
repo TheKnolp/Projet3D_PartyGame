@@ -10,6 +10,7 @@ using WiimoteApi;
 /// - Ferme tout proprement à la sortie du Play (évite le crash de l'éditeur).
 /// À placer sur UN SEUL GameObject.
 /// </summary>
+/// 
 [DefaultExecutionOrder(-100)]   // lit les manettes avant tous les autres scripts
 public class WiimoteHub : MonoBehaviour
 {
@@ -36,7 +37,8 @@ public class WiimoteHub : MonoBehaviour
     /// <summary>Une manette vient d'être perdue (le slot est déjà libéré).</summary>
     public event Action<WiimoteController> ControllerDisconnected;
 
-    readonly WiimoteController[] players = new WiimoteController[MaxPlayers];
+    [SerializeField]
+    public readonly WiimoteController[] players = new WiimoteController[MaxPlayers];
     float scanTimer;
     bool shuttingDown;
 
